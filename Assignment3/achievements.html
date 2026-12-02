@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Achievements | Arshiya.dev</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Felipa&family=Kaushan+Script&family=Story+Script&family=Tangerine:wght@400;700&family=Vujahday+Script&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           GENERAL STYLING
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fffaf7;
+            color: #554650;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+
+        /* =========================
+           NAVIGATION BAR
+        ========================= */
+
+        .navbar {
+            background-color: #5b3b55;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fffaf7;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #fffaf7;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #e6b9b5;
+        }
+
+
+        /* =========================
+           ACHIEVEMENTS SECTION
+        ========================= */
+
+        .achievements-section {
+            width: 88%;
+            max-width: 1200px;
+            margin: 60px auto;
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        .section-title {
+            color: #5b3b55;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #765d70;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+
+        /* =========================
+           ACHIEVEMENT CARDS
+        ========================= */
+
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            text-align: left;
+        }
+
+        .achievement-card {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #ead8d9;
+            box-shadow: 0 4px 12px rgba(91, 59, 85, 0.08);
+            position: relative;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 22px rgba(91, 59, 85, 0.15);
+        }
+
+        .achievement-number {
+            width: 42px;
+            height: 42px;
+            background-color: #a76570;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 17px;
+            margin-bottom: 18px;
+        }
+
+        .achievement-card h3 {
+            color: #5b3b55;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .achievement-card p {
+            color: #765d70;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .navbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .achievements-grid {
+                gap: 20px;
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                padding: 18px;
+            }
+
+            .logo {
+                font-size: 27px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .achievements-section {
+                width: 90%;
+                margin: 35px auto;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+
+            .section-description {
+                font-size: 14px;
+                margin-bottom: 28px;
+            }
+
+            .achievements-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .achievement-card {
+                padding: 24px;
+            }
+
+            .footer {
+                font-size: 12px;
+            }
+
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+            background-color: #5b3b55;
+            color: #fffaf7;
+            text-align: center;
+            padding: 22px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Arshiya.dev</h1>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="achievements.html" class="active">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ACHIEVEMENTS SECTION -->
+
+    <main>
+
+        <section class="achievements-section">
+
+            <h2 class="section-title">My Achievements</h2>
+
+            <p class="section-description">
+                Every small step is a part of my learning journey.
+            </p>
+
+
+            <div class="achievements-grid">
+
+                <!-- ACHIEVEMENT 1 -->
+
+                <div class="achievement-card">
+
+                    <div class="achievement-number">01</div>
+
+                    <h3>Built My First Website</h3>
+
+                    <p>
+                        Created my first website using HTML and CSS,
+                        learning how to structure and style web pages.
+                    </p>
+
+                </div>
+
+
+                <!-- ACHIEVEMENT 2 -->
+
+                <div class="achievement-card">
+
+                    <div class="achievement-number">02</div>
+
+                    <h3>Completed Coding Challenges</h3>
+
+                    <p>
+                        Practised coding problems and improved my
+                        logical thinking and problem-solving skills.
+                    </p>
+
+                </div>
+
+
+                <!-- ACHIEVEMENT 3 -->
+
+                <div class="achievement-card">
+
+                    <div class="achievement-number">03</div>
+
+                    <h3>Designed My Own Portfolio</h3>
+
+                    <p>
+                        Designed a personal portfolio to present
+                        my skills, projects and learning progress.
+                    </p>
+
+                </div>
+
+
+                <!-- ACHIEVEMENT 4 -->
+
+                <div class="achievement-card">
+
+                    <div class="achievement-number">04</div>
+
+                    <h3>My Next Goal</h3>
+
+                    <p>
+                        Continue learning new technologies and
+                        create more interesting projects.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>© 2026 Arshiya.dev | Made with creativity ♡</p>
+
+    </footer>
+
+</body>
+
+</html>

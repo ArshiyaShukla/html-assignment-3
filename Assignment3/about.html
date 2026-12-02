@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me | Arshiya.dev</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fffaf7;
+            color: #554650;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Header and Navigation */
+
+        .header {
+            background-color: #5b3b55;
+        }
+
+        .navbar {
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fffaf7;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #fffaf7;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #e6b9b5;
+        }
+
+        /* About Section */
+
+        .about-section {
+            width: 88%;
+            max-width: 1200px;
+            margin: 65px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 55px;
+            animation: fadeIn 1s ease;
+        }
+
+        .section-title {
+            color: #5b3b55;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .about-content {
+            background-color: #f5e9e7;
+            padding: 40px;
+            border-radius: 20px;
+            border-left: 6px solid #a76570;
+        }
+
+        .about-content h2 {
+            color: #5b3b55;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .about-content h3 {
+            color: #a76570;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .about-content p {
+            color: #554650;
+            font-size: 16px;
+            margin-bottom: 15px;
+            line-height: 1.9;
+        }
+
+        /* Quick Facts */
+
+        .quick-facts {
+            text-align: center;
+        }
+
+        .quick-facts h2 {
+            color: #5b3b55;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 34px;
+        }
+
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            margin-top: 25px;
+        }
+
+        .fact-card {
+            background-color: #ffffff;
+            padding: 28px 18px;
+            border-radius: 18px;
+            border: 1px solid #ead8d9;
+            box-shadow: 0 4px 12px rgba(91, 59, 85, 0.08);
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .fact-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 22px rgba(91, 59, 85, 0.15);
+        }
+
+        .fact-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .fact-card h3 {
+            color: #5b3b55;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .fact-card p {
+            color: #a76570;
+            font-size: 15px;
+        }
+
+        /* Footer */
+
+        .footer {
+            background-color: #5b3b55;
+            color: #fffaf7;
+            width: 100%;
+            min-height: 65px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 22px 15px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+        .footer p {
+            width: 100%;
+            margin: 0;
+            text-align: center;
+        }
+
+        /* Animation */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Tablet */
+
+        @media (max-width: 900px) {
+
+            .navbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .facts-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-section {
+                width: 90%;
+            }
+        }
+
+        /* Mobile */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                padding: 18px;
+            }
+
+            .logo {
+                font-size: 27px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .about-section {
+                width: 90%;
+                margin: 35px auto;
+                gap: 35px;
+            }
+
+            .about-content {
+                padding: 25px;
+            }
+
+            .about-content h2 {
+                font-size: 30px;
+            }
+
+            .about-content h3 {
+                font-size: 19px;
+            }
+
+            .about-content p {
+                font-size: 14px;
+            }
+
+            .quick-facts h2 {
+                font-size: 30px;
+            }
+
+            .facts-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .fact-card {
+                padding: 22px;
+            }
+
+            .footer {
+                margin-top: 40px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+
+    <header class="header">
+        <nav class="navbar">
+
+            <h1 class="logo">Arshiya.dev</h1>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- About Section -->
+
+    <main>
+
+        <section class="about-section">
+
+            <div class="about-content">
+
+                <h2>About Me</h2>
+
+                <h3>Hi! I'm Arshiya, a curious student.</h3>
+
+                <p>
+                    I enjoy exploring technology, learning new skills,
+                    and creating things through coding. I am always
+                    interested in discovering new ideas and improving
+                    my knowledge.
+                </p>
+
+                <p>
+                    My journey in technology is just beginning, and
+                    I'm excited to learn, experiment, and build
+                    projects along the way.
+                </p>
+
+            </div>
+
+            <!-- Quick Facts -->
+
+            <div class="quick-facts">
+
+                <h2>Quick Facts</h2>
+
+                <div class="facts-grid">
+
+                    <div class="fact-card">
+                        <span class="fact-icon">🎓</span>
+                        <h3>Education</h3>
+                        <p>B.Tech CSE (AI & ML)</p>
+                    </div>
+
+                    <div class="fact-card">
+                        <span class="fact-icon">📍</span>
+                        <h3>Based in</h3>
+                        <p>Gurugram, Haryana</p>
+                    </div>
+
+                    <div class="fact-card">
+                        <span class="fact-icon">💡</span>
+                        <h3>Dream Project</h3>
+                        <p>Build an app</p>
+                    </div>
+
+                    <div class="fact-card">
+                        <span class="fact-icon">💻</span>
+                        <h3>Currently Learning</h3>
+                        <p>HTML, CSS & Python</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+        <p>© 2026 Arshiya.dev | Made with creativity ♡</p>
+    </footer>
+
+</body>
+</html>

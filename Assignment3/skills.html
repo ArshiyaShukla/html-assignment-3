@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Skills | Arshiya.dev</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Felipa&family=Kaushan+Script&family=Story+Script&family=Tangerine:wght@400;700&family=Vujahday+Script&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           GENERAL STYLING
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fffaf7;
+            color: #554650;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+
+        /* =========================
+           NAVIGATION BAR
+        ========================= */
+
+        .navbar {
+            background-color: #5b3b55;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fffaf7;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #fffaf7;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #e6b9b5;
+        }
+
+
+        /* =========================
+           SKILLS SECTION
+        ========================= */
+
+        .skills-section {
+            width: 88%;
+            max-width: 1200px;
+            margin: 60px auto;
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        .section-title {
+            color: #5b3b55;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #765d70;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+
+        /* =========================
+           SKILL CARDS
+        ========================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            text-align: left;
+        }
+
+        .skill-card {
+            background-color: #ffffff;
+            padding: 28px;
+            border-radius: 18px;
+            border: 1px solid #ead8d9;
+            box-shadow: 0 4px 12px rgba(91, 59, 85, 0.08);
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 22px rgba(91, 59, 85, 0.15);
+        }
+
+        .skill-card h3 {
+            color: #5b3b55;
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .skill-card p {
+            color: #765d70;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+
+        /* =========================
+           SKILL PROGRESS BAR
+        ========================= */
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 9px;
+            color: #5b3b55;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 11px;
+            background-color: #f0e2e3;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background-color: #a76570;
+            border-radius: 20px;
+            animation: growBar 1.5s ease;
+        }
+
+        .html {
+            width: 85%;
+        }
+
+        .css {
+            width: 65%;
+        }
+
+        .flexbox {
+            width: 45%;
+        }
+
+        .problem-solving {
+            width: 70%;
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes growBar {
+            from {
+                width: 0;
+            }
+
+            to {
+                width: var(--bar-width);
+            }
+        }
+
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .navbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .skills-grid {
+                gap: 20px;
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                padding: 18px;
+            }
+
+            .logo {
+                font-size: 27px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .skills-section {
+                width: 90%;
+                margin: 35px auto;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+
+            .section-description {
+                font-size: 14px;
+                margin-bottom: 28px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .skill-card {
+                padding: 23px;
+            }
+
+            .footer {
+                font-size: 12px;
+            }
+
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+            background-color: #5b3b55;
+            color: #fffaf7;
+            text-align: center;
+            padding: 22px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Arshiya.dev</h1>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html" class="active">Skills</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- SKILLS SECTION -->
+
+    <main>
+
+        <section class="skills-section">
+
+            <h2 class="section-title">My Skills</h2>
+
+            <p class="section-description">
+                A few technologies and skills I am learning and exploring.
+            </p>
+
+
+            <div class="skills-grid">
+
+                <!-- HTML -->
+
+                <div class="skill-card">
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        Building the structure and content of web pages.
+                    </p>
+
+                    <div class="progress-info">
+                        <span>HTML</span>
+                        <span>85%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress html"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- CSS -->
+
+                <div class="skill-card">
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        Styling web pages with colors, layouts and designs.
+                    </p>
+
+                    <div class="progress-info">
+                        <span>CSS</span>
+                        <span>65%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress css"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- FLEXBOX -->
+
+                <div class="skill-card">
+
+                    <h3>Flexbox</h3>
+
+                    <p>
+                        Creating flexible and organized web layouts.
+                    </p>
+
+                    <div class="progress-info">
+                        <span>Flexbox</span>
+                        <span>45%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress flexbox"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- PROBLEM SOLVING -->
+
+                <div class="skill-card">
+
+                    <h3>Problem Solving</h3>
+
+                    <p>
+                        Understanding problems and developing logical solutions.
+                    </p>
+
+                    <div class="progress-info">
+                        <span>Problem Solving</span>
+                        <span>70%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress problem-solving"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>© 2026 Arshiya.dev | Made with creativity ♡</p>
+
+    </footer>
+
+</body>
+
+</html>

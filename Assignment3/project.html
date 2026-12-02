@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects | Arshiya.dev</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Felipa&family=Kaushan+Script&family=Story+Script&family=Tangerine:wght@400;700&family=Vujahday+Script&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           GENERAL STYLING
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fffaf7;
+            color: #554650;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+
+        /* =========================
+           NAVIGATION BAR
+        ========================= */
+
+        .navbar {
+            background-color: #5b3b55;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fffaf7;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #fffaf7;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #e6b9b5;
+        }
+
+
+        /* =========================
+           PROJECTS SECTION
+        ========================= */
+
+        .projects-section {
+            width: 88%;
+            max-width: 1200px;
+            margin: 60px auto;
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        .section-title {
+            color: #5b3b55;
+            font-family: 'Kaushan Script', cursive;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #765d70;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+
+        /* =========================
+           PROJECT CARDS
+        ========================= */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            text-align: left;
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #ead8d9;
+            box-shadow: 0 4px 12px rgba(91, 59, 85, 0.08);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 22px rgba(91, 59, 85, 0.15);
+        }
+
+        .project-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            color: #5b3b55;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #765d70;
+            font-size: 15px;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+
+        /* =========================
+           PROJECT TAGS
+        ========================= */
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-top: auto;
+        }
+
+        .tag {
+            background-color: #f5e9e7;
+            color: #805568;
+            padding: 6px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .navbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .projects-grid {
+                gap: 20px;
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                padding: 18px;
+            }
+
+            .logo {
+                font-size: 27px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .projects-section {
+                width: 90%;
+                margin: 35px auto;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+
+            .section-description {
+                font-size: 14px;
+                margin-bottom: 28px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .project-card {
+                padding: 24px;
+            }
+
+            .footer {
+                font-size: 12px;
+            }
+
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+            background-color: #5b3b55;
+            color: #fffaf7;
+            text-align: center;
+            padding: 22px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Arshiya.dev</h1>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="project.html" class="active">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <main>
+
+        <section class="projects-section">
+
+            <h2 class="section-title">My Projects</h2>
+
+            <p class="section-description">
+                Some ideas, experiments and projects I've worked on.
+            </p>
+
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 1 -->
+
+                <div class="project-card">
+
+                    <span class="project-icon">🌐</span>
+
+                    <h3>Personal Website</h3>
+
+                    <p>
+                        A personal portfolio website designed to showcase
+                        my introduction, skills, projects and achievements.
+                    </p>
+
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Web Design</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+
+                <div class="project-card">
+
+                    <span class="project-icon">🧩</span>
+
+                    <h3>Fun Quiz</h3>
+
+                    <p>
+                        A quiz project designed to make learning more
+                        interactive through questions and answers.
+                    </p>
+
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Logic</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 3 -->
+
+                <div class="project-card">
+
+                    <span class="project-icon">🌱</span>
+
+                    <h3>Go Green</h3>
+
+                    <p>
+                        A project focused on spreading awareness about
+                        environmental protection and sustainable living.
+                    </p>
+
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Creativity</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 4 -->
+
+                <div class="project-card">
+
+                    <span class="project-icon">💰</span>
+
+                    <h3>My Budget Planner</h3>
+
+                    <p>
+                        A simple project concept for organizing expenses
+                        and understanding basic budgeting.
+                    </p>
+
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Planning</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>© 2026 Arshiya.dev | Made with creativity ♡</p>
+
+    </footer>
+
+</body>
+
+</html>
